@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Shield Dashboard</title>
+<style>
+body { font-family: 'Segoe UI', sans-serif; background: #1a1a2e; color: white; display: flex; flex-direction: column; align-items: center; margin: 0; padding: 20px; }
+.header { width: 100%; max-width: 400px; text-align: center; margin-bottom: 20px; }
+.card { background: #16213e; border-radius: 15px; padding: 20px; width: 100%; max-width: 350px; margin-bottom: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); border-left: 5px solid #0f3460; }
+.temp { color: #e94560; font-size: 2.5em; font-weight: bold; }
+.hum { color: #4ecca3; font-size: 2.5em; font-weight: bold; }
+.label { font-size: 0.9em; text-transform: uppercase; color: #888; margin-bottom: 5px; }
+.status { display: inline-block; padding: 5px 15px; border-radius: 20px; font-size: 0.8em; margin-top: 10px; }
+.status-ok { background: #1b5e20; color: #81c784; }
+.btn { background: #0f3460; border: none; color: white; padding: 15px; border-radius: 10px; width: 100%; max-width: 390px; margin-top: 10px; font-weight: bold; }
+.graph { width: 100%; height: 60px; background: linear-gradient(90deg, transparent 0%, #e94560 50%, transparent 100%); opacity: 0.3; margin-top: 10px; clip-path: polygon(0 50%, 20% 40%, 40% 60%, 60% 30%, 80% 50%, 100% 20%, 100% 100%, 0% 100%); }
+</style>
+</head>
+<body>
+<div class="header">
+<h2>🛡️ SMART SHIELD</h2>
+<div style="font-size: 0.8em; color: #4ecca3;">● SYSTEM ONLINE (ESP32)</div>
+</div>
+
+<div class="card">
+<div class="label">Greenhouse Temp</div>
+<div class="temp">24.8°C</div>
+<div class="graph"></div>
+</div>
+
+<div class="card">
+<div class="label">Humidity Level</div>
+<div class="hum">62%</div>
+</div>
+
+<div class="card" style="border-left-color: #e94560;">
+<div class="label">Vents Status</div>
+<div style="font-size: 1.2em; font-weight: bold;">AUTOMATIC (CLOSED)</div>
+<div class="status status-ok">Frost Protection Active</div>
+</div>
+
+<button class="btn">MANUAL OVERRIDE</button>
+<button class="btn" style="background: #e94560;">EMERGENCY STOP</button>
+
+<div style="margin-top: 30px; font-size: 0.7em; color: #555;">Infomatrix 2026 | Hardware Control 5.3</div>
+</body>
+</html>
